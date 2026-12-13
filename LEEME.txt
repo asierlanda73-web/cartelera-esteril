@@ -1,0 +1,11 @@
+CUADRANTE ESTERILIZACION - APP INSTALABLE
+
+1) Sube TODOS estos archivos a un repositorio de GitHub (por ejemplo cartelera-esteril)
+   y activa GitHub Pages (Settings > Pages > Deploy from a branch > main > / (root)).
+2) Tus companeros abren el enlace en el movil:
+   - Android (Chrome): menu ⋮ > "Instalar aplicacion" / "Anadir a pantalla de inicio".
+   - iPhone (Safari): boton Compartir > "Anadir a pantalla de inicio".
+3) PARA ACTUALIZAR: en el repositorio, Add file > Upload files, sube el nuevo index.html
+   (mismo nombre, sustituye al anterior) y pulsa Commit changes.
+   En 1-2 minutos, los moviles con conexion lo reciben al abrir la app. No hay que reinstalar
+   ni tocar nada mas. (sw.js solo se sube una vez, esta version).
